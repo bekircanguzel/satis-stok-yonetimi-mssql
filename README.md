@@ -22,6 +22,7 @@ oluşturur; tüm dosyalar tekrar çalıştırılabilir.
 
 **Testler:** `tests/test_03_sp.sql` (03'ten sonra) ve `tests/test_04_triggers.sql` (04'ten sonra).
 Değişikliklerini geri alırlar; sonuç Messages sekmesinde `BASARILI / HATALI` olarak yazılır.
+Ekran görüntüleri: **[docs/TEST_SONUCLARI.md](docs/TEST_SONUCLARI.md)**
 
 ## Öne çıkan kararlar
 
