@@ -23,6 +23,9 @@ Birden çok depodan satış yapan bir dağıtım firması için 20 tablolu verit
 ├── 06_bonus_indeksler.sql    BONUS: ölçüme dayalı indeks önerileri (isteğe bağlı)
 ├── README.md                 Kısa özet
 ├── README_DETAYLI.md         Bu dosya
+├── docs/
+│   ├── TEST_SONUCLARI.md          Çalıştırma ve test sonuçlarının ekran görüntüleri
+│   └── ekran-goruntuleri/         Görsel dosyaları (8 adet .png)
 ├── tests/
 │   ├── test_03_sp.sql             SP fonksiyonel testleri (8 test)
 │   ├── test_04_triggers.sql       Trigger testleri (7 test)
@@ -59,6 +62,8 @@ Bu testler kendi değişikliklerini geri alır; veritabanı kirlenmez.
 **Eşzamanlılık testi** (iki ayrı SSMS sekmesi): `test_eszamanlilik_A.sql` çalıştırılır,
 15 saniye içinde başka bir sekmede `test_eszamanlilik_B.sql` çalıştırılır. A siparişi gerçekten
 commit ettiği için bu test veriyi değiştirir; temiz veriye dönmek için 01 → 04 yeniden çalıştırılır.
+
+Tüm adımların ve testlerin ekran görüntüleri: **[docs/TEST_SONUCLARI.md](docs/TEST_SONUCLARI.md)**
 
 ---
 
